@@ -1,0 +1,16 @@
+# life.py
+# A tiny script about existence :)
+
+def main():
+    phrases = [
+        "Commit your dreams.",
+        "Push your hopes.",
+        "Merge your fears.",
+        "Code your life."
+    ]
+
+    for phrase in phrases:
+        print(phrase)
+
+if __name__ == "__main__":
+    main()
